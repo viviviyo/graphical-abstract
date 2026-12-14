@@ -1,0 +1,6 @@
+{
+  "case_id": "ga-demo",
+  "workorder": "graphical_abstract",
+  "output_contract": ["diagram", "nodes", "edges", "layout", "render", "validation", "sources", "changes", "uncertainty"],
+  "paper": "paper.md"
+}
